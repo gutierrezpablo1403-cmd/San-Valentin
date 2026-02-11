@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Para ti ❤️</title>
+
+<style>
+body {
+    background: #ffe6e6;
+    font-family: Arial, sans-serif;
+    text-align: center;
+    padding-top: 80px;
+}
+button {
+    font-size: 22px;
+    padding: 12px 30px;
+    margin: 20px;
+    border-radius: 12px;
+    border: none;
+}
+#si {
+    background: #ff4d6d;
+    color: white;
+}
+#no {
+    background: gray;
+    position: absolute;
+}
+</style>
+</head>
+
+<body>
+
+<h1>¿Quieres ser mi San Valentín? 💖</h1>
+
+<button id="si">Sí 💘</button>
+<button id="no">No 😢</button>
+
+<script>
+const noBtn = document.getElementById("no");
+const siBtn = document.getElementById("si");
+
+function moverNo() {
+    noBtn.style.left = Math.random() * 70 + "%";
+    noBtn.style.top = Math.random() * 70 + "%";
+}
+
+noBtn.addEventListener("touchstart", moverNo);
+noBtn.addEventListener("mouseover", moverNo);
+
+siBtn.addEventListener("click", () => {
+    document.body.innerHTML = `
+        <h1 style="color:#d6336c;">¡Sabía que dirías que sí! 💖</h1>
+        <p style="font-size:22px;">Te amo mucho ❤️</p>
+    `;
+});
+</script>
+
+</body>
+</html>
